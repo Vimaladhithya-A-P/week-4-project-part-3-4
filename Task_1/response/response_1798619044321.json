@@ -1,0 +1,35 @@
+{
+  "candidate_name": "Asha Verma",
+  "score": 75,
+  "matched_skills": [
+    "Python",
+    "Django",
+    "REST APIs",
+    "PostgreSQL",
+    "Git",
+    "Problem-solving ability",
+    "Teamwork and collaboration",
+    "Willingness to learn new technologies"
+  ],
+  "missing_skills": [
+    "Flask",
+    "FastAPI",
+    "MySQL",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Pandas",
+    "NumPy",
+    "Docker",
+    "AWS",
+    "Azure",
+    "PyTest"
+  ],
+  "reasoning": "Asha Verma has a strong foundation as a Python Developer with a Bachelor's degree in Computer Science and relevant experience matching the 0-2 years requirement. She possesses core skills such as Python, Django, REST APIs, PostgreSQL, and Git, along with good teamwork and problem-solving abilities. However, she lacks some preferred and specific secondary technical skills mentioned in the job description such as Flask/FastAPI, MySQL, frontend basics (HTML, CSS, JavaScript), Docker, cloud platforms, and unit testing tools like PyTest.",
+  "token_usage": {
+    "input_tokens": 700,
+    "output_tokens": 278,
+    "total_tokens": 978
+  },
+  "estimated_cost": 0
+}

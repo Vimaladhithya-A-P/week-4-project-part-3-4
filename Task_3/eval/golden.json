@@ -1,0 +1,67 @@
+[
+ {
+  "resume": "Asha. Skills: Python, FastAPI, SQL, Docker, Git.",
+  "job": "Required skills: Python, FastAPI, SQL, Docker, Git",
+  "expected": [
+   "Python",
+   "FastAPI",
+   "SQL",
+   "Docker",
+   "Git"
+  ]
+ },
+ {
+  "resume": "Ravi. Built REST services in FastAPI (Python). Stored data in PostgreSQL using SQL queries.",
+  "job": "Required skills: Python, FastAPI, SQL, Docker, Git",
+  "expected": [
+   "Python",
+   "FastAPI",
+   "SQL"
+  ]
+ },
+ {
+  "resume": "Meena. Skills: Java, Spring, Git. Currently learning Python.",
+  "job": "Required skills: Python, FastAPI, SQL, Docker, Git",
+  "expected": [
+   "Git"
+  ]
+ },
+ {
+  "resume": "John. Containerised apps with Docker and managed code on GitHub with Git. Python scripts.",
+  "job": "Required skills: Python, FastAPI, SQL, Docker, Git",
+  "expected": [
+   "Python",
+   "Docker",
+   "Git"
+  ]
+ },
+ {
+  "resume": "Divya. Excel and Tableau analyst. Writes SQL reports daily.",
+  "job": "Required skills: Python, FastAPI, SQL, Docker, Git",
+  "expected": [
+   "SQL"
+  ]
+ },
+ {
+  "resume": "Karthik. Graphic designer skilled in Photoshop and Figma.",
+  "job": "Required skills: Python, FastAPI, SQL, Docker, Git",
+  "expected": []
+ },
+ {
+  "resume": "Sara. Python and Git. No experience with Docker or SQL yet.",
+  "job": "Required skills: Python, FastAPI, SQL, Docker, Git",
+  "expected": [
+   "Python",
+   "Git"
+  ]
+ },
+ {
+  "resume": "Imran. Project: inventory API with Python, FastAPI and Dockerfiles. Interested in SQL.",
+  "job": "Required skills: Python, FastAPI, SQL, Docker, Git",
+  "expected": [
+   "Python",
+   "FastAPI",
+   "Docker"
+  ]
+ }
+]
